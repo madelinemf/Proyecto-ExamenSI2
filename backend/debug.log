@@ -335,3 +335,377 @@ WARNING 2025-10-02 08:06:01,495 log 23556 15484 Not Found: /api/face/recognize/
 WARNING 2025-10-02 08:06:01,495 basehttp 23556 15484 "POST /api/face/recognize/ HTTP/1.1" 404 26
 WARNING 2025-10-02 08:06:12,608 log 23556 15484 Not Found: /api/face/recognize/
 WARNING 2025-10-02 08:06:12,609 basehttp 23556 15484 "POST /api/face/recognize/ HTTP/1.1" 404 26
+INFO 2025-12-17 22:23:40,609 autoreload 9656 21920 Watching for file changes with StatReloader
+INFO 2025-12-17 22:32:37,518 log 9656 3228 "OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+WARNING 2025-12-17 22:32:39,267 log 9656 3228 Unauthorized: /api/auth/login/
+WARNING 2025-12-17 22:32:39,269 log 9656 3228 "POST /api/auth/login/ HTTP/1.1" 401 71
+INFO 2025-12-17 22:33:14,449 log 9656 3228 "POST /api/auth/login/ HTTP/1.1" 200 670
+INFO 2025-12-17 22:33:14,523 log 9656 3228 "OPTIONS /api/expenses/ HTTP/1.1" 200 0
+INFO 2025-12-17 22:33:14,535 log 9656 28512 "OPTIONS /api/expenses/ HTTP/1.1" 200 0
+INFO 2025-12-17 22:33:14,704 log 9656 3228 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:33:14,713 log 9656 28512 "OPTIONS /api/reservations/ HTTP/1.1" 200 0
+INFO 2025-12-17 22:33:14,822 log 9656 3228 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:33:14,827 log 9656 28512 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:33:14,833 log 9656 3228 "OPTIONS /api/notifications/ HTTP/1.1" 200 0
+INFO 2025-12-17 22:33:14,921 log 9656 28512 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:33:14,951 log 9656 3228 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:33:15,050 log 9656 3228 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:33:42,032 log 9656 3228 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:33:42,120 log 9656 28512 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:33:42,129 log 9656 3228 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:33:42,216 log 9656 28512 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:33:42,227 log 9656 3228 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:33:42,314 log 9656 3228 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:34:11,205 log 9656 3228 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:34:11,305 log 9656 3228 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:34:11,306 log 9656 28512 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:34:11,403 log 9656 28512 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:34:11,408 log 9656 3228 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:34:11,497 log 9656 3228 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:38:18,121 autoreload 9656 21920 C:\Users\Usuario\OneDrive\Documentos\Me\SI2\Clon\pruebaRecFacial\backend\config\settings.py changed, reloading.
+INFO 2025-12-17 22:38:22,459 autoreload 33204 6296 Watching for file changes with StatReloader
+INFO 2025-12-17 22:44:27,903 autoreload 23632 11860 Watching for file changes with StatReloader
+INFO 2025-12-17 22:45:25,268 log 23632 30344 "POST /api/auth/login/ HTTP/1.1" 200 670
+INFO 2025-12-17 22:45:25,404 log 23632 30344 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:45:25,506 log 23632 29744 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:45:25,515 log 23632 30344 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:45:25,611 log 23632 30344 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:45:25,613 log 23632 29744 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:45:25,712 log 23632 29744 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:51:56,589 autoreload 23632 11860 C:\Users\Usuario\OneDrive\Documentos\Me\SI2\Clon\pruebaRecFacial\backend\accounts\serializers.py changed, reloading.
+INFO 2025-12-17 22:51:58,627 autoreload 23508 27700 Watching for file changes with StatReloader
+INFO 2025-12-17 22:57:22,668 log 23508 26496 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:57:22,783 log 23508 32808 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:57:22,793 log 23508 26496 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:57:22,898 log 23508 26496 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:57:22,898 log 23508 32808 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:57:23,010 log 23508 32808 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:57:26,855 log 23508 32808 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:57:26,977 log 23508 26496 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:57:26,985 log 23508 32808 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:57:27,095 log 23508 32808 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:57:27,098 log 23508 26496 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 22:57:27,193 log 23508 26496 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:02:25,404 log 23508 28992 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:02:25,508 log 23508 11860 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:02:25,517 log 23508 28992 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:02:25,642 log 23508 11860 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:02:25,642 log 23508 28992 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:02:25,764 log 23508 28992 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:02:38,656 autoreload 548 29412 Watching for file changes with StatReloader
+INFO 2025-12-17 23:03:03,551 log 548 12296 "POST /api/auth/login/ HTTP/1.1" 200 667
+INFO 2025-12-17 23:03:03,692 log 548 12296 "OPTIONS /api/users/ HTTP/1.1" 200 0
+INFO 2025-12-17 23:03:03,697 log 548 25280 "OPTIONS /api/units/ HTTP/1.1" 200 0
+INFO 2025-12-17 23:03:03,702 log 548 12296 "OPTIONS /api/security/events/ HTTP/1.1" 200 0
+INFO 2025-12-17 23:03:03,718 log 548 30604 "OPTIONS /api/security/events/ HTTP/1.1" 200 0
+INFO 2025-12-17 23:03:03,823 log 548 27472 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:03:03,832 log 548 12296 "GET /api/security/events/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:03:03,870 log 548 25280 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-17 23:03:03,929 log 548 27472 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:03:03,937 log 548 12296 "GET /api/security/events/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:03:03,992 log 548 25280 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-17 23:03:21,251 log 548 25280 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:03:21,343 log 548 25280 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:03:38,812 log 548 25280 "OPTIONS /api/face/register/ HTTP/1.1" 200 0
+INFO 2025-12-17 23:03:40,739 log 548 25280 "POST /api/face/register/ HTTP/1.1" 201 61
+INFO 2025-12-17 23:03:51,061 log 548 25280 "OPTIONS /api/face/recognize/ HTTP/1.1" 200 0
+INFO 2025-12-17 23:03:52,512 log 548 25280 "POST /api/face/recognize/ HTTP/1.1" 200 251
+INFO 2025-12-17 23:04:03,679 log 548 25280 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:04:03,758 log 548 25280 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:04:29,759 log 548 25280 "POST /api/face/recognize/ HTTP/1.1" 200 252
+INFO 2025-12-17 23:05:00,316 log 548 25280 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:05:00,391 log 548 25280 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:05:19,059 log 548 25280 "POST /api/face/register/ HTTP/1.1" 201 61
+INFO 2025-12-17 23:05:30,753 log 548 25280 "POST /api/face/recognize/ HTTP/1.1" 200 252
+INFO 2025-12-17 23:05:34,960 log 548 25280 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:05:34,994 log 548 12296 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-17 23:05:35,024 log 548 27472 "GET /api/security/events/ HTTP/1.1" 200 463
+INFO 2025-12-17 23:05:35,044 log 548 25280 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:05:35,109 log 548 27472 "GET /api/security/events/ HTTP/1.1" 200 463
+INFO 2025-12-17 23:05:35,109 log 548 12296 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-17 23:05:38,486 log 548 12296 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:05:38,571 log 548 27472 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:05:38,577 log 548 12296 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:05:38,659 log 548 27472 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:05:38,662 log 548 12296 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:05:38,742 log 548 12296 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:06:39,459 log 548 27472 "OPTIONS /api/vehicle-access-logs/?plate_number=&start_date=&end_date=&access_type= HTTP/1.1" 200 0
+INFO 2025-12-17 23:06:39,459 log 548 12296 "OPTIONS /api/vehicle-access-logs/?plate_number=&start_date=&end_date=&access_type= HTTP/1.1" 200 0
+INFO 2025-12-17 23:06:39,559 log 548 12296 "GET /api/vehicle-access-logs/?plate_number=&start_date=&end_date=&access_type= HTTP/1.1" 200 2
+INFO 2025-12-17 23:06:39,642 log 548 12296 "GET /api/vehicle-access-logs/?plate_number=&start_date=&end_date=&access_type= HTTP/1.1" 200 2
+INFO 2025-12-17 23:06:41,918 log 548 12296 "OPTIONS /api/vehicle-plates/ HTTP/1.1" 200 0
+INFO 2025-12-17 23:06:41,918 log 548 27472 "OPTIONS /api/vehicle-plates/ HTTP/1.1" 200 0
+INFO 2025-12-17 23:06:42,053 log 548 27472 "GET /api/vehicle-plates/ HTTP/1.1" 200 881
+INFO 2025-12-17 23:06:42,181 log 548 27472 "GET /api/vehicle-plates/ HTTP/1.1" 200 881
+INFO 2025-12-17 23:06:49,953 log 548 27472 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:06:50,046 log 548 27472 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:14:20,305 log 548 31760 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:14:20,390 log 548 31760 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:14:56,961 log 548 31760 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:14:56,977 log 548 32732 "GET /api/security/events/ HTTP/1.1" 200 463
+INFO 2025-12-17 23:14:57,024 log 548 27508 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-17 23:14:57,087 log 548 31760 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:14:57,107 log 548 32732 "GET /api/security/events/ HTTP/1.1" 200 463
+INFO 2025-12-17 23:14:57,164 log 548 27508 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-17 23:15:11,461 log 548 27508 "POST /api/face/recognize/ HTTP/1.1" 200 252
+INFO 2025-12-17 23:15:23,398 log 548 27508 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:15:23,491 log 548 27508 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:15:24,041 log 548 27508 "GET /api/vehicle-access-logs/?plate_number=&start_date=&end_date=&access_type= HTTP/1.1" 200 2
+INFO 2025-12-17 23:15:24,133 log 548 27508 "GET /api/vehicle-access-logs/?plate_number=&start_date=&end_date=&access_type= HTTP/1.1" 200 2
+INFO 2025-12-17 23:15:25,432 log 548 27508 "GET /api/vehicle-plates/ HTTP/1.1" 200 881
+INFO 2025-12-17 23:15:25,559 log 548 27508 "GET /api/vehicle-plates/ HTTP/1.1" 200 881
+INFO 2025-12-17 23:15:40,205 log 548 27508 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:15:40,281 log 548 27508 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:18:36,376 log 548 27508 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:18:36,473 log 548 27508 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:18:42,416 log 548 27508 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:18:42,507 log 548 32732 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:18:42,514 log 548 27508 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:18:42,606 log 548 27508 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:18:42,606 log 548 32732 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:18:42,690 log 548 32732 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:18:47,728 log 548 32732 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:18:47,819 log 548 27508 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:18:47,820 log 548 32732 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:18:47,908 log 548 27508 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:18:47,910 log 548 32732 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:18:47,994 log 548 32732 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:18:50,950 log 548 32732 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:18:51,027 log 548 32732 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:32:02,098 log 548 26304 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:32:02,184 log 548 26304 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:37:10,684 autoreload 548 29412 C:\Users\Usuario\OneDrive\Documentos\Me\SI2\Clon\pruebaRecFacial\backend\accounts\models.py changed, reloading.
+INFO 2025-12-17 23:37:15,652 autoreload 31040 6932 Watching for file changes with StatReloader
+INFO 2025-12-17 23:37:54,656 autoreload 31040 6932 C:\Users\Usuario\OneDrive\Documentos\Me\SI2\Clon\pruebaRecFacial\backend\accounts\apps.py changed, reloading.
+INFO 2025-12-17 23:37:56,133 autoreload 34484 29160 Watching for file changes with StatReloader
+INFO 2025-12-17 23:42:37,244 log 34484 31956 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:42:37,278 log 34484 34680 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-17 23:42:37,290 log 34484 23748 "GET /api/security/events/ HTTP/1.1" 200 617
+INFO 2025-12-17 23:42:37,385 log 34484 31956 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:42:37,405 log 34484 23748 "GET /api/security/events/ HTTP/1.1" 200 617
+INFO 2025-12-17 23:42:37,422 log 34484 34680 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-17 23:44:18,882 log 34484 34680 "GET /api/security/events/ HTTP/1.1" 200 617
+INFO 2025-12-17 23:44:18,990 log 34484 34680 "GET /api/security/events/ HTTP/1.1" 200 617
+INFO 2025-12-17 23:45:04,944 log 34484 31956 "GET /api/security/events/ HTTP/1.1" 200 617
+INFO 2025-12-17 23:45:04,945 log 34484 34680 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:45:04,975 log 34484 23748 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-17 23:45:05,043 log 34484 34680 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:45:05,049 log 34484 31956 "GET /api/security/events/ HTTP/1.1" 200 617
+INFO 2025-12-17 23:45:05,092 log 34484 23748 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-17 23:45:13,880 log 34484 23748 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:45:13,966 log 34484 23748 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:45:17,494 log 34484 23748 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:45:17,495 log 34484 34680 "GET /api/security/events/ HTTP/1.1" 200 617
+INFO 2025-12-17 23:45:17,515 log 34484 31956 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-17 23:45:17,588 log 34484 23748 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:45:17,594 log 34484 34680 "GET /api/security/events/ HTTP/1.1" 200 617
+INFO 2025-12-17 23:45:17,630 log 34484 31956 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-17 23:45:24,055 log 34484 31956 "GET /api/security/events/ HTTP/1.1" 200 617
+INFO 2025-12-17 23:45:24,133 log 34484 31956 "GET /api/security/events/ HTTP/1.1" 200 617
+INFO 2025-12-17 23:45:36,515 log 34484 31956 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:45:36,644 log 34484 31956 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:45:37,677 log 34484 31956 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:45:37,772 log 34484 31956 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:45:37,780 log 34484 34680 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:45:37,875 log 34484 34680 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:45:37,891 log 34484 31956 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:45:37,987 log 34484 31956 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:45:40,246 log 34484 31956 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:45:40,338 log 34484 34680 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:45:40,340 log 34484 31956 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:45:40,429 log 34484 31956 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:45:40,437 log 34484 34680 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:45:40,525 log 34484 34680 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:45:42,084 log 34484 34680 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:45:42,170 log 34484 31956 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:45:42,178 log 34484 34680 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:45:42,259 log 34484 31956 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:45:42,265 log 34484 34680 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:45:42,349 log 34484 34680 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:45:43,628 log 34484 34680 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:45:43,632 log 34484 23748 "GET /api/security/events/ HTTP/1.1" 200 617
+INFO 2025-12-17 23:45:43,664 log 34484 31956 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-17 23:45:43,741 log 34484 34680 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:45:43,741 log 34484 23748 "GET /api/security/events/ HTTP/1.1" 200 617
+INFO 2025-12-17 23:45:43,788 log 34484 31956 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-17 23:45:46,216 log 34484 31956 "GET /api/security/events/ HTTP/1.1" 200 617
+INFO 2025-12-17 23:45:46,293 log 34484 31956 "GET /api/security/events/ HTTP/1.1" 200 617
+INFO 2025-12-17 23:47:45,965 autoreload 34484 29160 C:\Users\Usuario\OneDrive\Documentos\Me\SI2\Clon\pruebaRecFacial\backend\accounts\apps.py changed, reloading.
+INFO 2025-12-17 23:47:49,482 autoreload 29100 31280 Watching for file changes with StatReloader
+INFO 2025-12-17 23:49:42,023 log 29100 7776 "POST /api/security/events/ HTTP/1.1" 201 159
+INFO 2025-12-17 23:49:42,106 log 29100 7776 "GET /api/security/events/ HTTP/1.1" 200 777
+INFO 2025-12-17 23:49:54,197 log 29100 7776 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:49:54,271 log 29100 7776 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:50:04,575 log 29100 7776 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:50:04,580 log 29100 25160 "GET /api/security/events/ HTTP/1.1" 200 777
+INFO 2025-12-17 23:50:04,604 log 29100 34624 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-17 23:50:04,667 log 29100 7776 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:50:04,667 log 29100 34372 "GET /api/security/events/ HTTP/1.1" 200 777
+INFO 2025-12-17 23:50:04,712 log 29100 34624 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-17 23:50:10,579 log 29100 34624 "GET /api/security/events/ HTTP/1.1" 200 777
+INFO 2025-12-17 23:50:10,658 log 29100 34624 "GET /api/security/events/ HTTP/1.1" 200 777
+INFO 2025-12-17 23:51:08,874 autoreload 29100 31280 C:\Users\Usuario\OneDrive\Documentos\Me\SI2\Clon\pruebaRecFacial\backend\accounts\models.py changed, reloading.
+INFO 2025-12-17 23:51:10,942 autoreload 29084 6344 Watching for file changes with StatReloader
+INFO 2025-12-17 23:51:52,015 autoreload 29084 6344 C:\Users\Usuario\OneDrive\Documentos\Me\SI2\Clon\pruebaRecFacial\backend\config\settings.py changed, reloading.
+INFO 2025-12-17 23:51:53,550 autoreload 32300 31676 Watching for file changes with StatReloader
+INFO 2025-12-17 23:53:25,383 log 32300 29664 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:53:25,415 log 32300 30316 "GET /api/security/events/ HTTP/1.1" 200 777
+INFO 2025-12-17 23:53:25,427 log 32300 29652 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-17 23:53:25,561 log 32300 29664 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:53:25,564 log 32300 544 "GET /api/security/events/ HTTP/1.1" 200 1210
+INFO 2025-12-17 23:53:25,631 log 32300 29652 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-17 23:53:53,890 log 32300 29652 "GET /api/security/events/ HTTP/1.1" 200 1645
+INFO 2025-12-17 23:53:53,980 log 32300 29652 "GET /api/security/events/ HTTP/1.1" 200 1797
+INFO 2025-12-17 23:54:28,682 log 32300 29652 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:54:28,785 log 32300 29652 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:54:28,788 log 32300 544 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:54:28,882 log 32300 544 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:54:28,891 log 32300 29652 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:54:28,977 log 32300 29652 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-17 23:54:29,822 log 32300 29652 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:54:29,836 log 32300 29664 "GET /api/security/events/ HTTP/1.1" 200 2837
+INFO 2025-12-17 23:54:29,857 log 32300 544 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-17 23:54:29,935 log 32300 29652 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:54:29,938 log 32300 30316 "GET /api/security/events/ HTTP/1.1" 200 3273
+INFO 2025-12-17 23:54:29,981 log 32300 544 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-17 23:54:30,556 log 32300 544 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:54:30,653 log 32300 544 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:54:42,295 log 32300 544 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:54:42,302 log 32300 29652 "GET /api/security/events/ HTTP/1.1" 200 4135
+INFO 2025-12-17 23:54:42,328 log 32300 30316 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-17 23:54:42,421 log 32300 544 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:54:42,423 log 32300 29652 "GET /api/security/events/ HTTP/1.1" 200 4429
+INFO 2025-12-17 23:54:42,472 log 32300 30316 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-17 23:54:44,925 log 32300 30316 "GET /api/security/events/ HTTP/1.1" 200 4865
+INFO 2025-12-17 23:54:45,012 log 32300 29652 "GET /api/security/events/ HTTP/1.1" 200 5017
+INFO 2025-12-17 23:58:04,577 log 32300 29652 "GET /api/security/events/ HTTP/1.1" 200 5169
+INFO 2025-12-17 23:58:04,682 log 32300 29652 "GET /api/security/events/ HTTP/1.1" 200 5321
+INFO 2025-12-17 23:58:36,682 log 32300 29652 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:58:36,705 log 32300 544 "GET /api/security/events/ HTTP/1.1" 200 5615
+INFO 2025-12-17 23:58:36,727 log 32300 30316 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-17 23:58:36,790 log 32300 29652 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:58:36,809 log 32300 29664 "GET /api/security/events/ HTTP/1.1" 200 6051
+INFO 2025-12-17 23:58:36,853 log 32300 30316 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-17 23:58:39,234 log 32300 30316 "GET /api/security/events/ HTTP/1.1" 200 6345
+INFO 2025-12-17 23:58:39,323 log 32300 30316 "GET /api/security/events/ HTTP/1.1" 200 6497
+INFO 2025-12-17 23:59:47,318 log 32300 30316 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:59:47,318 log 32300 29652 "GET /api/security/events/ HTTP/1.1" 200 6791
+INFO 2025-12-17 23:59:47,344 log 32300 29664 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-17 23:59:47,418 log 32300 30316 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:59:47,430 log 32300 29652 "GET /api/security/events/ HTTP/1.1" 200 7227
+INFO 2025-12-17 23:59:47,467 log 32300 29664 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-17 23:59:49,872 log 32300 29664 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-17 23:59:49,959 log 32300 29664 "GET /api/users/ HTTP/1.1" 200 1475
+WARNING 2025-12-18 00:00:06,047 log 32300 29664 Bad Request: /api/face/recognize/
+WARNING 2025-12-18 00:00:06,049 log 32300 29664 "POST /api/face/recognize/ HTTP/1.1" 400 39
+INFO 2025-12-18 00:00:30,784 log 32300 29664 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-18 00:00:30,877 log 32300 29664 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-18 00:00:39,687 log 32300 29664 "POST /api/face/recognize/ HTTP/1.1" 200 252
+INFO 2025-12-18 00:00:52,000 log 32300 30316 "GET /api/security/events/ HTTP/1.1" 200 8552
+INFO 2025-12-18 00:00:52,035 log 32300 29652 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-18 00:00:52,109 log 32300 29664 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-18 00:00:52,115 log 32300 30316 "GET /api/security/events/ HTTP/1.1" 200 8846
+INFO 2025-12-18 00:00:52,163 log 32300 29652 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-18 00:00:52,199 log 32300 29664 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-18 00:00:55,076 log 32300 29664 "GET /api/security/events/ HTTP/1.1" 200 9424
+INFO 2025-12-18 00:00:55,166 log 32300 29652 "GET /api/security/events/ HTTP/1.1" 200 9576
+WARNING 2025-12-18 00:04:28,882 log 32300 29652 Unauthorized: /api/security/events/
+WARNING 2025-12-18 00:04:28,883 log 32300 29652 "GET /api/security/events/ HTTP/1.1" 401 184
+WARNING 2025-12-18 00:04:28,969 log 32300 29664 Unauthorized: /api/security/events/
+WARNING 2025-12-18 00:04:28,970 log 32300 29664 "GET /api/security/events/ HTTP/1.1" 401 184
+INFO 2025-12-18 00:05:02,412 log 32300 29664 "POST /api/auth/login/ HTTP/1.1" 200 667
+INFO 2025-12-18 00:05:02,579 log 32300 29664 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-18 00:05:02,596 log 32300 30316 "GET /api/security/events/ HTTP/1.1" 200 10498
+INFO 2025-12-18 00:05:02,623 log 32300 29652 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-18 00:05:02,701 log 32300 29664 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-18 00:05:02,705 log 32300 30316 "GET /api/security/events/ HTTP/1.1" 200 10792
+INFO 2025-12-18 00:05:02,746 log 32300 29652 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-18 00:05:06,081 log 32300 29652 "GET /api/security/events/ HTTP/1.1" 200 11228
+INFO 2025-12-18 00:05:06,177 log 32300 29652 "GET /api/security/events/ HTTP/1.1" 200 11380
+INFO 2025-12-18 00:07:27,934 autoreload 32300 31676 C:\Users\Usuario\OneDrive\Documentos\Me\SI2\Clon\pruebaRecFacial\backend\config\settings.py changed, reloading.
+INFO 2025-12-18 00:07:30,140 autoreload 25740 26776 Watching for file changes with StatReloader
+INFO 2025-12-18 00:27:25,296 log 25740 18404 "POST /api/auth/login/ HTTP/1.1" 200 667
+INFO 2025-12-18 00:27:25,477 log 25740 9716 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-18 00:27:25,499 log 25740 9628 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-18 00:27:25,504 log 25740 18404 "GET /api/security/events/ HTTP/1.1" 200 11850
+INFO 2025-12-18 00:27:25,565 log 25740 25924 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-18 00:27:25,596 log 25740 18404 "GET /api/security/events/ HTTP/1.1" 200 12428
+INFO 2025-12-18 00:27:25,611 log 25740 9628 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-18 00:27:29,167 log 25740 9628 "GET /api/security/events/ HTTP/1.1" 200 12722
+INFO 2025-12-18 00:27:29,264 log 25740 9628 "GET /api/security/events/ HTTP/1.1" 200 12874
+INFO 2025-12-18 00:28:19,167 log 25740 9628 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-18 00:28:19,169 log 25740 25924 "GET /api/security/events/ HTTP/1.1" 200 13026
+INFO 2025-12-18 00:28:19,191 log 25740 18404 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-18 00:28:19,264 log 25740 9716 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-18 00:28:19,268 log 25740 25924 "GET /api/security/events/ HTTP/1.1" 200 13462
+INFO 2025-12-18 00:28:19,307 log 25740 18404 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-18 00:28:20,884 log 25740 18404 "GET /api/security/events/ HTTP/1.1" 200 13898
+INFO 2025-12-18 00:28:20,977 log 25740 18404 "GET /api/security/events/ HTTP/1.1" 200 14050
+INFO 2025-12-18 00:28:22,354 log 25740 18404 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-18 00:28:22,436 log 25740 18404 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-18 01:03:25,216 autoreload 25740 26776 C:\Users\Usuario\OneDrive\Documentos\Me\SI2\Clon\pruebaRecFacial\backend\config\settings.py changed, reloading.
+INFO 2025-12-18 01:03:27,892 autoreload 15684 27356 Watching for file changes with StatReloader
+INFO 2025-12-18 01:04:02,253 autoreload 15684 27356 C:\Users\Usuario\OneDrive\Documentos\Me\SI2\Clon\pruebaRecFacial\backend\accounts\middleware.py changed, reloading.
+INFO 2025-12-18 01:04:03,530 autoreload 31676 32504 Watching for file changes with StatReloader
+INFO 2025-12-18 01:04:19,122 autoreload 31676 32504 C:\Users\Usuario\OneDrive\Documentos\Me\SI2\Clon\pruebaRecFacial\backend\accounts\apps.py changed, reloading.
+INFO 2025-12-18 01:04:20,177 autoreload 17244 24416 Watching for file changes with StatReloader
+INFO 2025-12-18 01:05:27,725 autoreload 17244 24416 C:\Users\Usuario\OneDrive\Documentos\Me\SI2\Clon\pruebaRecFacial\backend\accounts\signals.py changed, reloading.
+INFO 2025-12-18 01:05:28,729 autoreload 24788 3548 Watching for file changes with StatReloader
+INFO 2025-12-18 01:05:48,170 autoreload 24788 3548 C:\Users\Usuario\OneDrive\Documentos\Me\SI2\Clon\pruebaRecFacial\backend\accounts\models.py changed, reloading.
+INFO 2025-12-18 01:05:49,214 autoreload 25744 28148 Watching for file changes with StatReloader
+INFO 2025-12-18 01:06:30,179 autoreload 25744 28148 C:\Users\Usuario\OneDrive\Documentos\Me\SI2\Clon\pruebaRecFacial\backend\accounts\models.py changed, reloading.
+INFO 2025-12-18 01:06:31,214 autoreload 25964 8180 Watching for file changes with StatReloader
+INFO 2025-12-18 01:07:26,317 autoreload 25964 8180 C:\Users\Usuario\OneDrive\Documentos\Me\SI2\Clon\pruebaRecFacial\backend\accounts\serializers.py changed, reloading.
+INFO 2025-12-18 01:07:27,331 autoreload 32648 29228 Watching for file changes with StatReloader
+INFO 2025-12-18 01:08:12,764 autoreload 32648 29228 C:\Users\Usuario\OneDrive\Documentos\Me\SI2\Clon\pruebaRecFacial\backend\accounts\serializers.py changed, reloading.
+INFO 2025-12-18 01:08:13,912 autoreload 23684 13652 Watching for file changes with StatReloader
+INFO 2025-12-18 01:09:55,153 autoreload 23684 13652 C:\Users\Usuario\OneDrive\Documentos\Me\SI2\Clon\pruebaRecFacial\backend\accounts\serializers.py changed, reloading.
+INFO 2025-12-18 01:09:56,180 autoreload 32956 31580 Watching for file changes with StatReloader
+INFO 2025-12-18 01:12:04,729 autoreload 32956 31580 C:\Users\Usuario\OneDrive\Documentos\Me\SI2\Clon\pruebaRecFacial\backend\accounts\serializers.py changed, reloading.
+INFO 2025-12-18 01:12:05,730 autoreload 18044 24988 Watching for file changes with StatReloader
+INFO 2025-12-18 06:18:36,816 autoreload 18044 24988 C:\Users\Usuario\OneDrive\Documentos\Me\SI2\Clon\pruebaRecFacial\backend\core\__init__.py changed, reloading.
+INFO 2025-12-18 06:18:39,408 autoreload 35928 33936 Watching for file changes with StatReloader
+INFO 2025-12-18 06:19:03,102 autoreload 35928 33936 C:\Users\Usuario\OneDrive\Documentos\Me\SI2\Clon\pruebaRecFacial\backend\accounts\serializers.py changed, reloading.
+INFO 2025-12-18 06:19:04,038 autoreload 35976 31648 Watching for file changes with StatReloader
+INFO 2025-12-18 07:14:09,161 log 35976 36040 "OPTIONS /api/users/ HTTP/1.1" 200 0
+INFO 2025-12-18 07:14:09,168 log 35976 23600 "OPTIONS /api/security/events/ HTTP/1.1" 200 0
+INFO 2025-12-18 07:14:09,168 log 35976 32812 "OPTIONS /api/units/ HTTP/1.1" 200 0
+INFO 2025-12-18 07:14:09,186 log 35976 9572 "OPTIONS /api/users/ HTTP/1.1" 200 0
+INFO 2025-12-18 07:14:09,186 log 35976 12016 "OPTIONS /api/units/ HTTP/1.1" 200 0
+INFO 2025-12-18 07:14:09,197 log 35976 13884 "OPTIONS /api/security/events/ HTTP/1.1" 200 0
+WARNING 2025-12-18 07:14:09,429 log 35976 23600 Unauthorized: /api/users/
+WARNING 2025-12-18 07:14:09,432 log 35976 32812 Unauthorized: /api/units/
+WARNING 2025-12-18 07:14:09,432 log 35976 36040 Unauthorized: /api/security/events/
+WARNING 2025-12-18 07:14:09,432 log 35976 23600 "GET /api/users/ HTTP/1.1" 401 184
+WARNING 2025-12-18 07:14:09,432 log 35976 32812 "GET /api/units/ HTTP/1.1" 401 184
+WARNING 2025-12-18 07:14:09,434 log 35976 36040 "GET /api/security/events/ HTTP/1.1" 401 184
+WARNING 2025-12-18 07:14:09,511 log 35976 23600 Unauthorized: /api/users/
+WARNING 2025-12-18 07:14:09,511 log 35976 23600 "GET /api/users/ HTTP/1.1" 401 184
+WARNING 2025-12-18 07:14:09,511 log 35976 32812 Unauthorized: /api/units/
+WARNING 2025-12-18 07:14:09,511 log 35976 36040 Unauthorized: /api/security/events/
+WARNING 2025-12-18 07:14:09,516 log 35976 32812 "GET /api/units/ HTTP/1.1" 401 184
+WARNING 2025-12-18 07:14:09,516 log 35976 36040 "GET /api/security/events/ HTTP/1.1" 401 184
+INFO 2025-12-18 07:14:21,611 log 35976 36040 "OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+INFO 2025-12-18 07:14:22,557 log 35976 36040 "POST /api/auth/login/ HTTP/1.1" 200 667
+INFO 2025-12-18 07:14:22,664 log 35976 36040 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-18 07:14:22,685 log 35976 32812 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-18 07:14:22,718 log 35976 23600 "GET /api/security/events/ HTTP/1.1" 200 15844
+INFO 2025-12-18 07:14:22,734 log 35976 36040 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-18 07:14:22,768 log 35976 32812 "GET /api/units/ HTTP/1.1" 200 1538
+INFO 2025-12-18 07:14:22,788 log 35976 23600 "GET /api/security/events/ HTTP/1.1" 200 16426
+INFO 2025-12-18 07:14:25,267 log 35976 23600 "GET /api/security/events/ HTTP/1.1" 200 16579
+INFO 2025-12-18 07:14:25,340 log 35976 23600 "GET /api/security/events/ HTTP/1.1" 200 16732
+INFO 2025-12-18 07:15:14,350 log 35976 32812 "OPTIONS /api/expenses/ HTTP/1.1" 200 0
+INFO 2025-12-18 07:15:14,351 log 35976 23600 "OPTIONS /api/expenses/ HTTP/1.1" 200 0
+INFO 2025-12-18 07:15:14,436 log 35976 32812 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-18 07:15:14,441 log 35976 23600 "OPTIONS /api/reservations/ HTTP/1.1" 200 0
+INFO 2025-12-18 07:15:14,509 log 35976 23600 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-18 07:15:14,509 log 35976 32812 "GET /api/expenses/ HTTP/1.1" 200 2
+INFO 2025-12-18 07:15:14,509 log 35976 23600 "OPTIONS /api/notifications/ HTTP/1.1" 200 0
+INFO 2025-12-18 07:15:14,589 log 35976 23600 "GET /api/reservations/ HTTP/1.1" 200 2
+INFO 2025-12-18 07:15:14,589 log 35976 32812 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-18 07:15:14,652 log 35976 32812 "GET /api/notifications/ HTTP/1.1" 200 2
+INFO 2025-12-18 07:15:27,120 log 35976 32812 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-18 07:15:27,184 log 35976 32812 "GET /api/users/ HTTP/1.1" 200 1475
+INFO 2025-12-18 07:15:40,108 log 35976 32812 "OPTIONS /api/face/recognize/ HTTP/1.1" 200 0
+INFO 2025-12-18 07:15:41,486 log 35976 32812 "POST /api/face/recognize/ HTTP/1.1" 200 252

@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://127.0.0.1:8000/api",
+  baseURL: "http://127.0.0.1:8003/api",
 });
 
 // Interceptor para agregar token automáticamente
@@ -65,6 +65,11 @@ export const createVisitor = (data) => API.post("/visitors/", data);
 
 // Endpoints de seguridad
 export const getSecurityEvents = () => API.get("/security/events/");
+export const getSystemLogs = () => API.get("/security/events/"); // Alias for clarity
+export const createManualLog = (description) => API.post("/security/events/", {
+  event_type: 'MANUAL_LOG', // Ensure backend supports this choice
+  description: description
+});
 export const createSecurityEvent = (data) => API.post("/security/events/", data);
 
 // Endpoints de mantenimiento
@@ -85,14 +90,14 @@ export const vehicleAPI = {
   createPlate: (data) => API.post("/vehicle-plates/", data),
   updatePlate: (id, data) => API.put(`/vehicle-plates/${id}/`, data),
   deletePlate: (id) => API.delete(`/vehicle-plates/${id}/`),
-  
+
   // Reconocimiento OCR
-  recognizePlate: (imageData, cameraId = '') => 
-    API.post("/ocr/recognize-plate/", { 
-      image: imageData, 
-      camera_id: cameraId 
+  recognizePlate: (imageData, cameraId = '') =>
+    API.post("/ocr/recognize-plate/", {
+      image: imageData,
+      camera_id: cameraId
     }),
-  
+
   // Logs de acceso
   getAccessLogs: (params = {}) => API.get("/vehicle-access-logs/", { params }),
 };

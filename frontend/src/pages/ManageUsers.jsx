@@ -1,6 +1,6 @@
 import { useState, useEffect, useContext } from "react";
 import { AuthContext } from "../context/AuthContext";
-import axios from "axios";
+import { getUsers, register, updateUserRole } from "../api";
 
 export default function ManageUsers() {
   const { user } = useContext(AuthContext);
@@ -15,15 +15,11 @@ export default function ManageUsers() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
 
-  const token = localStorage.getItem("access");
-
   // Cargar usuarios
   useEffect(() => {
     const fetchUsers = async () => {
       try {
-        const response = await axios.get("http://localhost:8000/api/auth/users/", {
-          headers: { Authorization: `Bearer ${token}` },
-        });
+        const response = await getUsers();
         setUsers(response.data);
       } catch (err) {
         setError("Error al cargar usuarios");
@@ -40,13 +36,7 @@ export default function ManageUsers() {
   const handleCreateUser = async (e) => {
     e.preventDefault();
     try {
-      const response = await axios.post(
-        "http://localhost:8000/api/auth/register/",
-        newUser,
-        {
-          headers: { Authorization: `Bearer ${token}` },
-        }
-      );
+      const response = await register(newUser);
       setUsers([...users, response.data]);
       setNewUser({
         username: "",
@@ -64,13 +54,7 @@ export default function ManageUsers() {
   // Actualizar rol de usuario
   const handleUpdateRole = async (userId, newRole) => {
     try {
-      const response = await axios.patch(
-        `http://localhost:8000/api/auth/users/${userId}/role/`,
-        { user_type: newRole },
-        {
-          headers: { Authorization: `Bearer ${token}` },
-        }
-      );
+      await updateUserRole(userId, newRole);
       setUsers(
         users.map((u) => (u.id === userId ? { ...u, user_type: newRole } : u))
       );

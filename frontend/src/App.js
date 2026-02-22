@@ -26,6 +26,7 @@ import ViewVisitors from "./pages/ViewVisitors";
 import VehiclePlateManagement from "./pages/VehiclePlateManagement";
 import PlateRecognition from "./pages/PlateRecognition";
 import VehicleAccessLog from "./pages/VehicleAccessLog";
+import SystemLog from "./pages/SystemLog";
 
 function App() {
   return (
@@ -64,7 +65,7 @@ function App() {
               </PrivateRoute>
             }
           />
-          
+
           {/* Rutas existentes */}
           <Route
             path="/manage-users"
@@ -154,6 +155,15 @@ function App() {
               </PrivateRoute>
             }
           />
+          <Route
+            path="/system-log"
+            element={
+              <PrivateRoute allowedRoles={["admin", "security"]}>
+                <SystemLog />
+              </PrivateRoute>
+            }
+          />
+
 
           {/* 🔥 NUEVAS RUTAS - OCR DE PLACAS */}
           <Route

@@ -123,18 +123,30 @@ class SecurityEvent(models.Model):
         ('plate_recognition', 'Plate Recognition'),
         ('unauthorized_access', 'Unauthorized Access'),
         ('suspicious_activity', 'Suspicious Activity'),
+        # System Events
+        ('LOGIN', 'Inicio de Sesión'),
+        ('LOGOUT', 'Cierre de Sesión'),
+        ('CREATE', 'Creación de Registro'),
+        ('UPDATE', 'Actualización de Registro'),
+        ('DELETE', 'Eliminación de Registro'),
+        ('MANUAL_LOG', 'Bitácora Manual'),
     ]
     event_type = models.CharField(max_length=30, choices=EVENT_TYPES)
     description = models.TextField()
     timestamp = models.DateTimeField(auto_now_add=True)
     image = models.ImageField(upload_to='security_images/', null=True, blank=True)
-    user = models.ForeignKey(  # 👈 NUEVO CAMPO AGREGADO
+    user = models.ForeignKey( 
         User, 
         on_delete=models.SET_NULL, 
         null=True, 
         blank=True,
         related_name='security_events'
     )
+    # New fields for Request Logging
+    ip_address = models.GenericIPAddressField(null=True, blank=True)
+    request_method = models.CharField(max_length=10, null=True, blank=True)
+    request_path = models.CharField(max_length=255, null=True, blank=True)
+    response_status = models.IntegerField(null=True, blank=True)
 
     def __str__(self):
         return f"{self.event_type} - {self.timestamp}"

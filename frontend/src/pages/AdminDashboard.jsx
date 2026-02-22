@@ -23,7 +23,7 @@ export default function AdminDashboard() {
           getUnits(),
           getSecurityEvents()
         ]);
-        
+
         setStats({
           users: usersRes.data.length,
           units: unitsRes.data.length,
@@ -188,6 +188,13 @@ export default function AdminDashboard() {
             <h3>Gestión de Expensas</h3>
             <p>Administrar expensas y estados de cuenta</p>
           </Link>
+
+          {/* Bitácora / Logs */}
+          <Link to="/system-log" style={cardStyle}>
+            <div style={iconStyle}>📜</div>
+            <h3>Bitácora del Sistema</h3>
+            <p>Historial de eventos y registros manuales</p>
+          </Link>
         </div>
 
         {/* Estadísticas rápidas */}
@@ -205,14 +212,14 @@ export default function AdminDashboard() {
               {loading ? "..." : stats.users}
             </p>
           </div>
-          
+
           <div style={statCardStyle}>
             <h4 style={{ margin: "0 0 10px 0", color: "#2c3e50" }}>Unidades</h4>
             <p style={{ margin: 0, fontSize: "24px", fontWeight: "bold", color: "#2ecc71" }}>
               {loading ? "..." : stats.units}
             </p>
           </div>
-          
+
           <div style={statCardStyle}>
             <h4 style={{ margin: "0 0 10px 0", color: "#2c3e50" }}>Eventos Hoy</h4>
             <p style={{ margin: 0, fontSize: "24px", fontWeight: "bold", color: "#e74c3c" }}>

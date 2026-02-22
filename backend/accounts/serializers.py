@@ -39,8 +39,10 @@ class UserSerializer(serializers.ModelSerializer):
             'birth_date',
             'user_type',
             'is_active',
+            'is_superuser',
+            'is_staff',
         ]
-        read_only_fields = ['id', 'is_active']
+        read_only_fields = ['id', 'is_active', 'is_superuser', 'is_staff']
 
 
 class UnitSerializer(serializers.ModelSerializer):
